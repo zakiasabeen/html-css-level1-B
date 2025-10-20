@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: 'Roboto';
+}
+
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: #fff;
+}
+
+#nav {
+    height: 100px;
+    width: 100%;
+    /* background-color: teal; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 40px;
+
+}
+
+#nav-part1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h3 {
+    font-size: 17px;
+    font-weight: 500;
+    border: 1.5px solid #000;
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+
+#nav-part1 img {
+    font-size: 10px;
+    font-weight: 200;
+    border: 1.5px solid #000;
+    padding: 4px 8px;
+    border-radius: 50px;
+}
+
+#nav-part2 h1 {
+    font-weight: 500;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+#nav-part3 button {
+    padding: 7px 12px;
+    border-radius: 50px;
+    border: 1.5px solid #000;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#btn-org {
+    border-color: orangered;
+    background-color: orangered;
+    color: #fff;
+
+}
+
+/* use to target direct child main> h1  */
+#main>h1 {
+    font-size: 130px;
+    text-transform: uppercase;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+}
+
+/* ager background main image laga rahe hoon to BACKGROUND SIZE COVER aur jab image tag pe laga rahe ho to OBJECT FIT COVER */
+
+.img{
+    height: 360px;
+    width: 280px;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: top;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.img #modal4{
+    height: 360px;
+    width: 280px;
+    border-radius: 20px;
+    /* object-fit: cover; */
+    /* object-position: top; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+#modal1{
+    transform: translate(-50%,-50%) rotate(-30deg);
+}
+
+#modal2{
+    transform: translate(-50%,-50%) rotate(-20deg);
+}
+
+#modal3{
+    transform: translate(-50%,-50%) rotate(-10deg);
+}
+
+#btm-left{
+    position: absolute;
+    bottom: 5%;
+    left: 3%;
+    font-size: 17px;
+
+}
+
+#icons{
+    position: absolute;
+    bottom: 5%;
+    right: 3%;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+#register{
+    position: absolute;
+    margin-top: 20px;
+    bottom: 5%;
+    right: 2%;
+    font-size:15px ;
+}
